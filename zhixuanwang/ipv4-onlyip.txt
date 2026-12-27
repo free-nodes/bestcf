@@ -1,10 +1,16 @@
-104.18.40.51
-104.18.41.203
-172.64.157.126
-104.18.36.63
-172.64.151.3
-172.64.158.40
-172.64.152.138
-104.18.36.75
-104.18.44.17
-172.64.147.35
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200122-BUR 1798385507 2640562891</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
