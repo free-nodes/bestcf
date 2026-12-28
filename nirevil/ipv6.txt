@@ -1,7 +1,7 @@
-162.159.198.1:443#NiREvil优选IPv6 | 12-27 14:31 | bestcf.tools12345.com
-[2c0f:f248:a39a:46d7:1c10:9bf8:a045:52c7]:443#NiREvil优选 | CF | Default | 0ms | 0mbps
-[2405:8100:5297:5d7a:8e30:1afb:a5f2:2662]:443#NiREvil优选 | CF | Default | 0ms | 0mbps
-[2405:b500:df5c:9d89:6e6:9cb9:d695:5323]:443#NiREvil优选 | CF | Default | 0ms | 0mbps
-[2a06:98c5:8acc:e40e:f96b:24a4:e10b:b86e]:443#NiREvil优选 | CF | Default | 0ms | 0mbps
-[2400:cb00:d91a:33cd:d690:fc49:ea7:6010]:443#NiREvil优选 | CF | Default | 0ms | 0mbps
+162.159.198.1:443#NiREvil优选IPv6 | 12-28 15:31 | bestcf.tools12345.com
+[2803:f800:3a64:95a2:8ed2:ce11:3f0c:104e]:443#NiREvil优选 | CF | Default | 0ms | 0mbps
+[2405:b500:e292:df3c:b757:a2c2:d856:2ba1]:443#NiREvil优选 | CF | Default | 0ms | 0mbps
+[2606:4700:e84f:9bec:1166:b471:9d38:ea9c]:443#NiREvil优选 | CF | Default | 0ms | 0mbps
+[2400:cb00:f703:6f97:ba99:7b82:d659:cdf3]:443#NiREvil优选 | CF | Default | 0ms | 0mbps
+[2400:cb00:8670:9f86:23d4:44e6:8408:280b]:443#NiREvil优选 | CF | Default | 0ms | 0mbps
 162.159.197.1:443#NiREvil优选IPv6 | 分享免费优选网 bestcf.tools12345.com
